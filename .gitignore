@@ -1,0 +1,15 @@
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Eval outputs
+evals/outputs/

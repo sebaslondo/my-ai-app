@@ -1,0 +1,12 @@
+[
+  {
+    "id": "chat_001",
+    "question": "What is AI?",
+    "expected_keywords": ["artificial intelligence", "machines", "learning"]
+  },
+  {
+    "id": "chat_002",
+    "question": "What is machine learning?",
+    "expected_keywords": ["data", "algorithm", "model"]
+  }
+]

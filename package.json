@@ -1,0 +1,29 @@
+{
+  "name": "my-ai-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e": "playwright test --project=chromium",
+    "test:e2e:headed": "playwright test --project=chromium --headed",
+    "test:e2e:smoke": "playwright test tests/e2e/smoke.spec.js --project=chromium",
+    "test:evals": "./venv/bin/python evals/python/run_eval.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebaslondo/my-ai-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sebaslondo/my-ai-app/issues"
+  },
+  "homepage": "https://github.com/sebaslondo/my-ai-app#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "allure-commandline": "^2.38.0",
+    "allure-playwright": "^3.6.0"
+  }
+}
